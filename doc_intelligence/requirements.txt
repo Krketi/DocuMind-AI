@@ -1,0 +1,39 @@
+# ============================================
+# DocuMind AI - Requirements
+# ============================================
+
+# Core Framework
+streamlit==1.35.0
+
+# LangChain + RAG
+langchain==0.2.5
+langchain-community==0.2.5
+langchain-anthropic==0.1.19
+
+# Claude API
+anthropic==0.29.0
+
+# PDF Processing
+pypdf==4.2.0
+
+
+# Embeddings (Free, no API key needed)
+sentence-transformers==3.0.1
+
+# Vector Database
+faiss-cpu==1.8.0
+
+# OpenAI Whisper (for voice transcription)
+openai==1.35.3
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.7.4
+
+# Optional: for better PDF parsing
+pdfplumber==0.11.0
+
+# Hugging Face (for embeddings backend)
+huggingface-hub==0.23.4
+transformers==4.41.2
+torch==2.3.1
